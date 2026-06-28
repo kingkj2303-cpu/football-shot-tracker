@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Football Shot Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+
+    <!-- ================= GOAL ================= -->
+
+    <div id="shootingArea">
+
+        <div id="goal"></div>
+
+    </div>
+
+    <!-- ================= FOOT ================= -->
+
+    <div class="card">
+
+        <h2>Foot</h2>
+
+        <div class="buttonGroup" id="footGroup">
+
+            <button class="active">Left</button>
+            <button>Right</button>
+            <button>Header</button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= SHOT TYPE ================= -->
+
+    <div class="card">
+
+        <h2>Shot Type</h2>
+
+        <div class="buttonGroup" id="typeGroup">
+
+            <button class="active">Power</button>
+            <button>Curl</button>
+            <button>Volley</button>
+            <button>Penalty</button>
+            <button>Free Kick</button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= RESULT ================= -->
+
+    <div class="card">
+
+        <h2>Result</h2>
+
+        <div class="buttonGroup" id="resultGroup">
+
+            <button class="active">Goal</button>
+            <button>Saved</button>
+            <button>Missed</button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= Reset ================= -->
+
+    <div class="card">
+
+        <div class="buttonGroup" id="resetGroup">
+
+            <button id="resetShotBtn" class="resetBtn">Reset Shot</button>
+        </div>
+    </div>
+
+    <!-- ================= OVERALL ================= -->
+
+    <div class="card">
+
+        <h2>Overall</h2>
+
+        <div class="statsGrid">
+
+            <div class="statBox">
+                <label>Total Shots</label>
+                <span id="totalShots">0</span>
+            </div>
+
+            <div class="statBox">
+                <label>Goals</label>
+                <span id="goalCount">0</span>
+            </div>
+
+            <div class="statBox">
+                <label>Saved</label>
+                <span id="savedCount">0</span>
+            </div>
+
+            <div class="statBox">
+                <label>Missed</label>
+                <span id="missedCount">0</span>
+            </div>
+
+            <div class="statBox full">
+                <label>Overall Conversion</label>
+                <span id="overallConversion">0%</span>
+            </div>
+
+            <div class="statBox full">
+                <label>On Target</label>
+                <span id="onTarget">0%</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOT BREAKDOWN ================= -->
+
+    <div class="card">
+
+        <h2>Foot Breakdown</h2>
+
+        <div class="breakdown">
+
+            <div class="row">
+                <span>Left Foot</span>
+                <span id="leftStats">0 / 0 (0%)</span>
+            </div>
+
+            <div class="row">
+                <span>Right Foot</span>
+                <span id="rightStats">0 / 0 (0%)</span>
+            </div>
+
+            <div class="row">
+                <span>Headers</span>
+                <span id="headerStats">0 / 0 (0%)</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= SHOT TYPES ================= -->
+
+    <div class="card">
+
+        <h2>Shot Type Breakdown</h2>
+
+        <div class="breakdown">
+
+            <div class="row">
+                <span>Power</span>
+                <span id="powerStats">0 / 0 (0%)</span>
+            </div>
+
+            <div class="row">
+                <span>Curl</span>
+                <span id="curlStats">0 / 0 (0%)</span>
+            </div>
+
+            <div class="row">
+                <span>Volley</span>
+                <span id="volleyStats">0 / 0 (0%)</span>
+            </div>
+
+            <div class="row">
+                <span>Penalty</span>
+                <span id="penaltyStats">0 / 0 (0%)</span>
+            </div>
+
+            <div class="row">
+                <span>Free Kick</span>
+                <span id="freeKickStats">0 / 0 (0%)</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

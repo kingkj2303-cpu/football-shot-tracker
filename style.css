@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+    background: #0A0A0A;
+    color: white;
+}
+
+.container {
+    max-width: 520px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 14px;
+    color: #E5E5E5;
+}
+
+/* ================= GOAL ================= */
+
+#shootingArea {
+    height: 200px;              /* smaller box */
+    background: #151515;
+    border-radius: 22px;
+    position: relative;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#goal {
+    width: 72%;
+    height: 160px;          /* keep original */
+    border: 4px solid white;
+    position: absolute;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%) scale(0.75);
+    transform-origin: bottom center;
+}
+
+/* ================= CARDS ================= */
+
+.card {
+    background: #151515;
+    border-radius: 20px;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+/* ================= BUTTONS ================= */
+
+.buttonGroup {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.buttonGroup button {
+    border: none;
+    border-radius: 999px;
+    background: #252525;
+    color: white;
+    padding: 11px 18px;
+    cursor: pointer;
+    transition: .2s;
+    font-size: 15px;
+}
+
+.buttonGroup button:hover {
+    background: #3A3A3A;
+}
+
+.buttonGroup button.active {
+    background: #E5E5E5;
+    color: black;
+}
+
+/* ================= OVERALL GRID ================= */
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.statBox {
+    background: #1F1F1F;
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+}
+
+.statBox.full {
+    grid-column: span 2;
+}
+
+.statBox label {
+    display: block;
+    color: #BDBDBD;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.statBox span {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* ================= BREAKDOWN ================= */
+
+.breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #1F1F1F;
+    border-radius: 16px;
+
+    padding: 18px 20px;
+
+    transition: .2s;
+}
+
+.row:hover {
+    background: #2A2A2A;
+    transform: translateY(-2px);
+}
+
+.row span:first-child {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
+
+.row span:last-child {
+    font-size: 16px;
+    font-weight: 700;
+    color: #E5E5E5;
+}
+
+/* ================= MARKERS ================= */
+
+.marker {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+
+.goalMarker {
+    background: #1ED760;
+}
+
+.savedMarker {
+    background: white;
+    border: 3px solid #1ED760;
+}
+
+.missedMarker {
+    background: #FF3B30;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:520px) {
+
+    .statsGrid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+#resetGroup {
+    justify-content: center;
+}
